@@ -5,3 +5,4 @@ SQLAlchemy
 Flask_SQLAlchemy
 gunicorn
 pandas
+Flask-Login
