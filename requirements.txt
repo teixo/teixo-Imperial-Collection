@@ -2,3 +2,6 @@ Flask
 pandas
 gunicorn
 SQLAlchemy
+Flask_SQLAlchemy
+gunicorn
+pandas
